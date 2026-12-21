@@ -6,7 +6,7 @@ import streamlit as st
 from metrics import filter_data, totals, rollup, ask_data
 
 ROOT=Path(__file__).resolve().parent
-ART=ROOT/"artifacts"
+ART=ROOT
 st.set_page_config(page_title="Zippto | Night Owl",page_icon="🌙",layout="wide",initial_sidebar_state="expanded")
 st.markdown("""
 <style>
@@ -22,7 +22,7 @@ h1,h2,h3 {letter-spacing:-.025em;color:#193247;}
 
 @st.cache_data
 def load():
-    d=pd.read_csv(ROOT/"dashboard_data/orders_analytics.csv.gz")
+    d=pd.read_csv(ROOT/"orders_analytics.csv.gz")
     return d,pd.read_csv(ART/"experiment_effects.csv"),pd.read_csv(ART/"weekly_experiment.csv"),json.loads((ART/"randomization.json").read_text()),pd.read_csv(ART/"forecast.csv"),pd.read_csv(ART/"daytime_bonus.csv"),json.loads((ART/"audit.json").read_text())
 data,experiment,weekly,balance,forecast,bonus,audit=load()
 
