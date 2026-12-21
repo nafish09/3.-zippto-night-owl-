@@ -1,0 +1,14 @@
+test_all_question_results_against_dashboard (test_metrics.AnalyticsTests.test_all_question_results_against_dashboard) ... ok
+test_assigned_experiment_denominator (test_metrics.AnalyticsTests.test_assigned_experiment_denominator) ... ok
+test_chat_grounding (test_metrics.AnalyticsTests.test_chat_grounding) ... ok
+test_cleaning_reconciliation (test_metrics.AnalyticsTests.test_cleaning_reconciliation) ... ok
+test_cost_only_empty_night_row (test_metrics.AnalyticsTests.test_cost_only_empty_night_row) ... ok
+test_filters_and_drilldown (test_metrics.AnalyticsTests.test_filters_and_drilldown) ... ok
+test_fixed_cost (test_metrics.AnalyticsTests.test_fixed_cost) ... ok
+test_public_data_minimization (test_metrics.AnalyticsTests.test_public_data_minimization) ... ok
+test_sql_rerun (test_metrics.AnalyticsTests.test_sql_rerun) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.106s
+
+OK

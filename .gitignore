@@ -1,0 +1,9 @@
+data/
+output/
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+clean_log.txt
+analysis_log.txt

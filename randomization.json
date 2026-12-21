@@ -1,0 +1,85 @@
+{
+  "free_users": 21098,
+  "control_users": 20902,
+  "expected_each": 21000.0,
+  "srm_p": 0.341349404644516,
+  "city_balance_p": 0.4924894781041237,
+  "city_counts": {
+    "control": {
+      "Bengaluru": 7119,
+      "Gurugram": 3798,
+      "Hyderabad": 3731,
+      "Mumbai": 6254
+    },
+    "free_delivery": {
+      "Bengaluru": 7255,
+      "Gurugram": 3729,
+      "Hyderabad": 3727,
+      "Mumbai": 6387
+    }
+  },
+  "baseline_orders": {
+    "metric": "Pre-launch orders / assigned user",
+    "free": 3.40757417764717,
+    "control": 3.4141230504257964,
+    "difference": -0.006548872778626258,
+    "ci_low": -0.0648290719398331,
+    "ci_high": 0.051731326382580586,
+    "p_value": 0.8256813902954211,
+    "method": "Welch t, user-level"
+  },
+  "signup_age": {
+    "metric": "Signup age (days)",
+    "free": 253.61716750402883,
+    "control": 256.56879724428285,
+    "difference": -2.9516297402540204,
+    "ci_low": -5.161402926572066,
+    "ci_high": -0.7418565539359752,
+    "p_value": 0.008847049709197698,
+    "method": "Welch t, user-level"
+  },
+  "delivery_fee_check": {
+    "control": {
+      "orders": 13589,
+      "mean_fee": 25.0,
+      "zero_fee_share": 0.0
+    },
+    "free_delivery": {
+      "orders": 15754,
+      "mean_fee": 0.0,
+      "zero_fee_share": 1.0
+    }
+  },
+  "novelty_contrast": {
+    "metric": "Treatment effect change: final two vs first two weeks",
+    "free": -0.01827187411129017,
+    "control": 0.003923069562721271,
+    "difference": -0.02219494367401144,
+    "ci_low": -0.027894445871286404,
+    "ci_high": -0.016495441476736473,
+    "p_value": 2.347921843834108e-14,
+    "method": "Welch t, user-level"
+  },
+  "covariate_adjusted_sensitivity": [
+    {
+      "metric": "night_orders",
+      "difference": 0.09683406443629282,
+      "ci_low": 0.0672058778065287,
+      "ci_high": 0.12646225106605694,
+      "p_value": 1.494992911067922e-10
+    },
+    {
+      "metric": "night_variable_cm",
+      "difference": -12.478218866237716,
+      "ci_low": -14.15680762825493,
+      "ci_high": -10.799630104220503,
+      "p_value": 4.348631962338191e-48
+    }
+  ],
+  "frequency_relative_lift": {
+    "lift_pct": 14.854997818945147,
+    "ci_low_pct": 10.088280518827641,
+    "ci_high_pct": 19.8281094210915
+  },
+  "signup_age_smd": -0.02554993072266113
+}

@@ -1,0 +1,39 @@
+{
+  "selected_model": "Last week",
+  "models": [
+    {
+      "model": "Last week",
+      "mae": 55.0,
+      "rmse": 63.29691935631623,
+      "errors": [
+        -22.0,
+        99.0,
+        -70.0,
+        -29.0
+      ]
+    },
+    {
+      "model": "Recent 3-week mean",
+      "mae": 57.25,
+      "rmse": 86.7680496752372,
+      "errors": [
+        -167.66666666666652,
+        7.333333333333485,
+        -11.333333333333485,
+        -42.666666666666515
+      ]
+    },
+    {
+      "model": "Linear trend",
+      "mae": 118.14166666666745,
+      "rmse": 134.10312056191935,
+      "errors": [
+        55.49999999999909,
+        223.400000000001,
+        106.66666666666833,
+        87.00000000000136
+      ]
+    }
+  ],
+  "band_method": "plus/minus largest absolute one-step validation error; illustrative, not a confidence interval"
+}
